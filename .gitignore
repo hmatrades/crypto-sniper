@@ -1,22 +1,19 @@
-__pycache__/
-*.py[cod]
-*$py.class
-*.so
-.Python
-venv/
-env/
-.venv/
+# node / typescript
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# runtime data (paper ledger, live ledger)
+data/
+
+# secrets — NEVER commit
 .env
 .env.local
 *.log
-.DS_Store
-.pytest_cache/
-.mypy_cache/
-.coverage
-htmlcov/
-dist/
-build/
-*.egg-info/
 private_keys.txt
 wallet.json
 secrets.yaml
+
+# os
+.DS_Store
