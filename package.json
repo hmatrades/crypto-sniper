@@ -1,0 +1,23 @@
+{
+  "name": "sol-sniper",
+  "version": "1.0.0",
+  "description": "Filter-first Solana new-pool sniper — weighted safety gauntlet + exit discipline. Paper mode by default.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "start": "tsx sniper.ts",
+    "test": "tsx --test sniper.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@solana/spl-token": "^0.4.9",
+    "@solana/web3.js": "^1.95.4",
+    "bs58": "^6.0.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.9.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
